@@ -1,0 +1,88 @@
+header {
+  background-color: #610c3b;
+  text-align: center;
+  padding: 20px;
+  border: 10px;
+  border-radius: 10px;
+  margin: 5px;
+  font-family: Lucida Console;
+  color: white;
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background-color: rgb(175, 226, 247);
+}
+
+header:hover {
+  background-color: brown;
+}
+
+nav > ul > li > a {
+  text-decoration: none;
+  color: white;
+}
+
+nav > ul {
+  text-decoration: none;
+  display: flex;
+  list-style-type: none;
+  text-align: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav {
+  background-color: #16527d;
+  border: 10px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+h3 {
+  padding: 10px;
+  font-family: "American Typewriter, serif";
+}
+
+img {
+  border-radius: 50%;
+  width: 200px;
+  margin: auto;
+  vertical-align: middle;
+  display: flex;
+  margin: 100px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+p {
+  display: flex;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 10px;
+  text-align: justify;
+}
+footer {
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+ul {
+  display: grid;
+}
+
+button {
+  background-color: #16527d;
+  color: white;
+  float: right;
+  margin-right: 10%;
+}
+
+button:hover {
+  background-color: #610c3b;
+}
+
+#message {
+  color: green;
+  font-weight: bold;
+  padding-left: 10px;
+}
