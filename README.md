@@ -10,7 +10,6 @@
       <li>How to make tables, forms and list in html.</li>
       <li>How to beautify web pages using CSS</li>
       <li>What are the major components of someone's portfolio</li>
-      <li>Introduction of javascript.</li>
     </ul>
   </body>
 </html>
